@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import { ArrowUp, Briefcase, Code2, Hammer, Layers, Mail, MapPin, X } from "lucide-react"
-import { knowledgeBase, profile } from "@/data/profile"
+import { profile } from "@/data/profile"
 import MiniMe, { type Mood } from "./MiniMe"
 
 type Message = { role: "user" | "assistant"; content: string }
@@ -92,7 +92,7 @@ export default function AgentChat() {
       const res = await fetch("/api/chat", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ messages: next.slice(1), knowledge: knowledgeBase() }),
+        body: JSON.stringify({ messages: next.slice(1) }),
       })
       if (!res.ok || !res.body) {
         const detail = await res.json().catch(() => null)

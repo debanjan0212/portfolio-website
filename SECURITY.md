@@ -38,7 +38,9 @@ workflow is red, the site says so.
   Netlify environment variables. `.env` is git-ignored and Trivy scans every
   change for committed secrets.
 - **The chat endpoint** is rate-limited per IP, caps message count and length,
-  and only answers from a curated collection.
+  and only answers from the site's own profile and a curated collection. The
+  profile is built on the server from `client/src/data/profile.ts`; a request
+  cannot supply its own.
 
 ## What this does not claim
 

@@ -1,10 +1,8 @@
 import type { Config, Context } from "@netlify/functions"
-import { orchestrate, type ChatMessage } from "../../shared/agent/orchestrator"
+import { orchestrate } from "../../shared/agent/orchestrator"
+import { chatRequest } from "../../shared/agent/request"
 import { blobStore } from "../../shared/agent/store-blobs"
 import { resolveConfigs } from "../../shared/agent/llm"
-
-const MAX_MESSAGES = 20
-const MAX_CHARS = 4000
 
 const WINDOW_MS = 60_000
 const MAX_PER_WINDOW = 12
@@ -35,18 +33,14 @@ export default async (req: Request, context: Context) => {
     )
   }
 
-  let body: { messages?: ChatMessage[]; knowledge?: string; email?: string }
+  let body: Parameters<typeof chatRequest>[0]
   try {
     body = await req.json()
   } catch {
     return Response.json({ error: "Invalid JSON body." }, { status: 400 })
   }
 
-  const messages = (body.messages || [])
-    .filter((m) => m && (m.role === "user" || m.role === "assistant") && typeof m.content === "string")
-    .slice(-MAX_MESSAGES)
-    .map((m) => ({ role: m.role, content: m.content.slice(0, MAX_CHARS) }))
-
+  const { messages, baseProfile, askerEmail } = chatRequest(body)
   if (messages.length === 0) {
     return Response.json({ error: "No messages supplied." }, { status: 400 })
   }
@@ -54,10 +48,10 @@ export default async (req: Request, context: Context) => {
   try {
     const result = await orchestrate({
       messages,
-      baseProfile: (body.knowledge || "").slice(0, 20000),
+      baseProfile,
       store: blobStore,
       configs,
-      askerEmail: body.email,
+      askerEmail,
       // Netlify resolves rough geo at the edge. Used only to answer "what time
       // is it" style questions - never stored, never logged.
       live: {
