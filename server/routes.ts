@@ -1,6 +1,7 @@
 import type { Express, Request, Response } from "express";
 import { createServer, type Server } from "http";
-import { orchestrate, entryFromAnswer, type ChatMessage } from "../shared/agent/orchestrator";
+import { orchestrate, entryFromAnswer } from "../shared/agent/orchestrator";
+import { chatRequest } from "../shared/agent/request";
 import { buildAndSendDigest } from "../shared/agent/digest";
 import { fileStore } from "../shared/agent/store-file";
 import { seedCollection } from "../shared/agent/seed";
@@ -12,9 +13,6 @@ import { fetchAll } from "../shared/live/github";
  * only the storage adapter differs (a gitignored JSON file instead of Netlify
  * Blobs), so what you exercise locally is what ships.
  */
-
-const MAX_MESSAGES = 20;
-const MAX_CHARS = 4000;
 
 const WINDOW_MS = 60_000;
 const MAX_PER_WINDOW = 12;
@@ -42,24 +40,17 @@ async function handleChat(req: Request, res: Response) {
     });
   }
 
-  const body = req.body as { messages?: ChatMessage[]; knowledge?: string; email?: string };
-  const messages = (body?.messages || [])
-    .filter(
-      (m) => m && (m.role === "user" || m.role === "assistant") && typeof m.content === "string",
-    )
-    .slice(-MAX_MESSAGES)
-    .map((m) => ({ role: m.role, content: m.content.slice(0, MAX_CHARS) }));
-
+  const { messages, baseProfile, askerEmail } = chatRequest(req.body);
   if (messages.length === 0) {
     return res.status(400).json({ error: "No messages supplied." });
   }
 
   const result = await orchestrate({
     messages,
-    baseProfile: (body?.knowledge || "").slice(0, 20000),
+    baseProfile,
     store: fileStore,
     configs,
-    askerEmail: body?.email,
+    askerEmail,
     live: { visitorTz: Intl.DateTimeFormat().resolvedOptions().timeZone },
   });
 
