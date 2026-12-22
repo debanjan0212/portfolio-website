@@ -38,7 +38,7 @@ const seeds: { q: string; a: string; tags?: string[] }[] = [
   },
   {
     q: "What is the largest migration he has run?",
-    a: "800+ servers from on-premises to private EKS clusters at TransUnion, supporting telecom clients including Charter Communications, Comcast and Oracle. Alongside it he ran 200+ production deployments at a 99.8% success rate, handling 50+ releases a week.",
+    a: "800+ servers from on-premises to private EKS clusters at TransUnion, supporting telecom clients in the US. Alongside it he ran 200+ production deployments at a 99.8% success rate, handling 50+ releases a week.",
     tags: ["migration", "scale", "transunion", "eks"],
   },
   {
@@ -58,23 +58,23 @@ const seeds: { q: string; a: string; tags?: string[] }[] = [
   },
   {
     q: "What has he done with cost optimisation?",
-    a: "Several things. He cut Docker images from 850MB to 320MB across 30+ microservices at Signeasy, took build times from 18 minutes to 9 via GitHub Actions with parallel execution for roughly 30% off CodeBuild costs, and was part of a 3-person team targeting a 25% AWS reduction. Earlier, his ELK migration for Royal Mail cut operational costs by 40%.",
+    a: "Several things. He cut Docker images from 850MB to 320MB across 30+ microservices at Signeasy, took build times from 18 minutes to 9 via GitHub Actions with parallel execution for roughly 30% off CodeBuild costs, and was part of a 3-person team targeting a 25% AWS reduction. Earlier, his ELK migration for a national postal client cut operational costs by 40%.",
     tags: ["cost", "finops", "optimisation", "docker", "aws"],
   },
   {
     q: "Has he led or mentored a team?",
-    a: "Yes. He led and mentored 15 graduates at TCS building the Kanryo GitOps platform, and led a 10-member support team at Capgemini running Royal Mail infrastructure at 99.5% SLA compliance. He's open to formal lead or manager roles.",
+    a: "Yes. He led and mentored 15 graduates at TCS building the Kanryo GitOps platform, and led a 10-member support team at Capgemini running a national postal client's infrastructure at 99.5% SLA compliance. He's open to formal lead or manager roles.",
     tags: ["leadership", "mentoring", "team", "manager"],
   },
   {
     q: "What is his incident management and on-call experience?",
-    a: "He carried 24/7 on-call at TransUnion for telecom port-in and port-out operations. At Hitachi he shipped around 180 monitors wired into ServiceNow and PagerDuty for Toyota North America, replacing email-based triage, and built an ingestion pipeline handling 15,000 to 18,000 incident emails a day. He works to SLIs, SLOs and error budgets.",
+    a: "He carried 24/7 on-call at TransUnion for telecom port-in and port-out operations. At Hitachi he shipped around 180 monitors wired into ServiceNow and PagerDuty for a North American automotive client, replacing email-based triage, and built an ingestion pipeline handling 15,000 to 18,000 incident emails a day. He works to SLIs, SLOs and error budgets.",
     tags: ["incident", "oncall", "pagerduty", "slo", "servicenow"],
   },
   {
-    q: "What did he do on the Toyota project?",
-    a: "He led DataDog APM and RUM instrumentation across 9 Toyota North America applications spanning 200+ repositories, on Lambda, ECS Fargate and EKS Fargate, covering Java backends and Angular frontends. He also built the incident email ingestion pipeline and around 180 monitors, and removed 5 to 6 hours of daily manual health-check toil through automation.",
-    tags: ["toyota", "tmna", "datadog", "apm", "rum"],
+    q: "What did he do on the automotive project?",
+    a: "He led DataDog APM and RUM instrumentation across 9 applications of a North American automotive client spanning 200+ repositories, on Lambda, ECS Fargate and EKS Fargate, covering Java backends and Angular frontends. He also built the incident email ingestion pipeline and around 180 monitors, and removed 5 to 6 hours of daily manual health-check toil through automation.",
+    tags: ["automotive", "datadog", "apm", "rum"],
   },
   {
     q: "What is his Infrastructure as Code experience?",
@@ -98,7 +98,7 @@ const seeds: { q: string; a: string; tags?: string[] }[] = [
   },
   {
     q: "How would you rate him out of 10, or how good is he?",
-    a: "I won't put a number on him — a self-rating from someone's own website is worth nothing, and you shouldn't trust one. Judge him on the record instead: 800+ servers migrated to private EKS at a 99.8% deployment success rate, an observability platform delivered for an agentic AI product, APM and RUM across 200+ Toyota repositories, 40% off Royal Mail's operational costs. Ask me about any of those and I'll give you specifics you can check.",
+    a: "I won't put a number on him — a self-rating from someone's own website is worth nothing, and you shouldn't trust one. Judge him on the record instead: 800+ servers migrated to private EKS at a 99.8% deployment success rate, an observability platform delivered for an agentic AI product, APM and RUM across 200+ client repositories, 40% off a postal client's operational costs. Ask me about any of those and I'll give you specifics you can check.",
     tags: ["rating", "rate", "score", "how good", "opinion", "best", "strong"],
   },
   {
@@ -148,7 +148,7 @@ const seeds: { q: string; a: string; tags?: string[] }[] = [
   },
   {
     q: "What does he do about alert fatigue?",
-    a: "Treats it as a design problem rather than a tuning problem. At Toyota he applied Grok parsing and reference-table enrichment to strip false positives and de-duplicate repeats before anything reached a human, and replaced email-based triage with ~180 monitors routed through ServiceNow and PagerDuty. The goal is fewer alerts that all matter, not more alerts that mostly don't.",
+    a: "Treats it as a design problem rather than a tuning problem. For an automotive client he applied Grok parsing and reference-table enrichment to strip false positives and de-duplicate repeats before anything reached a human, and replaced email-based triage with ~180 monitors routed through ServiceNow and PagerDuty. The goal is fewer alerts that all matter, not more alerts that mostly don't.",
     tags: ["alert", "fatigue", "noise", "monitoring", "paging", "signal"],
   },
   {
@@ -173,7 +173,7 @@ const seeds: { q: string; a: string; tags?: string[] }[] = [
   },
   {
     q: "Why should we hire him?",
-    a: "I'd rather give you the facts and let you decide, since I'm hardly an impartial witness. He has spent eight years making large systems explainable — 800+ servers migrated at 99.8% deployment success, 40% off Royal Mail's operational costs, APM and RUM across 200+ Toyota repositories, and the observability platform for an agentic AI product. If those are the problems on your desk, he has solved versions of them already.",
+    a: "I'd rather give you the facts and let you decide, since I'm hardly an impartial witness. He has spent eight years making large systems explainable — 800+ servers migrated at 99.8% deployment success, 40% off a postal client's operational costs, APM and RUM across 200+ client repositories, and the observability platform for an agentic AI product. If those are the problems on your desk, he has solved versions of them already.",
     tags: ["hire", "why", "fit", "candidate", "recruit"],
   },
   {
@@ -208,13 +208,13 @@ const seeds: { q: string; a: string; tags?: string[] }[] = [
   /* ------------------------------------------------------------------ */
   {
     q: "What did he do at Capgemini?",
-    a: "Three years, August 2018 to November 2021, across Mumbai, Bangalore and Chennai. He architected the enterprise-wide ELK migration off legacy Nagios for Royal Mail, led a 10-member support team at 99.5% SLA compliance, and designed a Kafka-based big data cluster for US mail processing that onboarded 8 enterprise clients in six months. He also put ITIL incident, change and problem management in place through ServiceNow, and introduced SonarQube and Nexus.",
-    tags: ["capgemini", "royal mail", "elk", "first job", "history"],
+    a: "Three years, August 2018 to November 2021, across Mumbai, Bangalore and Chennai. He architected the enterprise-wide ELK migration off legacy Nagios for a national postal client, led a 10-member support team at 99.5% SLA compliance, and designed a Kafka-based big data cluster for US mail processing that onboarded 8 enterprise clients in six months. He also put ITIL incident, change and problem management in place through ServiceNow, and introduced SonarQube and Nexus.",
+    tags: ["capgemini", "postal", "elk", "first job", "history"],
   },
   {
-    q: "Tell me about the Royal Mail ELK migration",
-    a: "It replaced legacy Nagios with an ELK stack across Royal Mail infrastructure — the whole estate, not a pilot. The measured outcome was 40% lower operational cost and 60% faster incident resolution. It is the piece of work that pushed him from infrastructure support into observability properly, because the argument he had to make internally was not 'this tool is nicer', it was 'the current tooling cannot answer the questions we are being asked during incidents'.",
-    tags: ["royal mail", "elk", "nagios", "migration", "capgemini", "logstash"],
+    q: "Tell me about the ELK migration",
+    a: "It replaced legacy Nagios with an ELK stack across a national postal client's infrastructure — the whole estate, not a pilot. The measured outcome was 40% lower operational cost and 60% faster incident resolution. It is the piece of work that pushed him from infrastructure support into observability properly, because the argument he had to make internally was not 'this tool is nicer', it was 'the current tooling cannot answer the questions we are being asked during incidents'.",
+    tags: ["postal", "elk", "nagios", "migration", "capgemini", "logstash"],
   },
   {
     q: "What did he do at TCS?",
@@ -228,7 +228,7 @@ const seeds: { q: string; a: string; tags?: string[] }[] = [
   },
   {
     q: "What did he do at TransUnion?",
-    a: "Just over two years, December 2022 to January 2025, on Order Management System infrastructure for telecom clients with $1B+ revenue — Charter Communications, Comcast and Oracle. He migrated 800+ servers from on-premises to private EKS clusters, ran 200+ production deployments at 99.8% success across 50+ releases a week, built monitoring for 50+ microservices and 100+ applications on ELK, Prometheus and Grafana, led the OS migration from CentOS/RHEL to AlmaLinux across production, and wrote Ansible playbooks that cut manual configuration work by 75%. He carried 24/7 on-call for port-in and port-out operations throughout.",
+    a: "Just over two years, December 2022 to January 2025, on Order Management System infrastructure for US telecom clients with $1B+ revenue. He migrated 800+ servers from on-premises to private EKS clusters, ran 200+ production deployments at 99.8% success across 50+ releases a week, built monitoring for 50+ microservices and 100+ applications on ELK, Prometheus and Grafana, led the OS migration from CentOS/RHEL to AlmaLinux across production, and wrote Ansible playbooks that cut manual configuration work by 75%. He carried 24/7 on-call for port-in and port-out operations throughout.",
     tags: ["transunion", "neustar", "eks", "migration", "on-call", "telecom"],
   },
   {
@@ -252,14 +252,14 @@ const seeds: { q: string; a: string; tags?: string[] }[] = [
     tags: ["dr", "disaster recovery", "failover", "aws", "resilience"],
   },
   {
-    q: "What did he build for Toyota?",
-    a: "He led DataDog APM and RUM instrumentation across 9 Toyota Motors North America applications spanning 200+ repositories, on Lambda, ECS Fargate and EKS Fargate — Java backends and Angular frontends. He shipped around 180 monitors wired into ServiceNow webhooks and PagerDuty, which replaced email-based triage entirely, and removed 5–6 hours of daily manual health-check toil with Python and Bash.",
-    tags: ["toyota", "tmna", "datadog", "apm", "rum", "hitachi"],
+    q: "What did he build for the automotive client?",
+    a: "He led DataDog APM and RUM instrumentation across 9 applications of a North American automotive client spanning 200+ repositories, on Lambda, ECS Fargate and EKS Fargate — Java backends and Angular frontends. He shipped around 180 monitors wired into ServiceNow webhooks and PagerDuty, which replaced email-based triage entirely, and removed 5–6 hours of daily manual health-check toil with Python and Bash.",
+    tags: ["automotive", "datadog", "apm", "rum", "hitachi"],
   },
   {
     q: "Tell me about the incident email pipeline",
-    a: "Toyota's incident traffic arrived as email — 15,000 to 18,000 a day. He built a cron-driven ingestion pipeline that pushed them into DataDog at 1,000 per 8-minute cycle, with Grok parsing and reference-table enrichment to kill duplicates and false positives. Triage went from hours of manual reading to near-real-time routing. It is his favourite kind of problem: unglamorous, nobody wants it, and it gives a team back most of a working day.",
-    tags: ["toyota", "automation", "datadog", "python", "toil", "pipeline"],
+    a: "The automotive client's incident traffic arrived as email — 15,000 to 18,000 a day. He built a cron-driven ingestion pipeline that pushed them into DataDog at 1,000 per 8-minute cycle, with Grok parsing and reference-table enrichment to kill duplicates and false positives. Triage went from hours of manual reading to near-real-time routing. It is his favourite kind of problem: unglamorous, nobody wants it, and it gives a team back most of a working day.",
+    tags: ["automotive", "automation", "datadog", "python", "toil", "pipeline"],
   },
 
   /* ------------------------------------------------------------------ */
@@ -272,7 +272,7 @@ const seeds: { q: string; a: string; tags?: string[] }[] = [
   },
   {
     q: "When would he tell a team not to add more monitoring?",
-    a: "When nobody acts on what is already there. More dashboards on top of alerts nobody reads makes the noise problem worse, not better. His order of operations is: find the alerts that fire and get ignored, delete or fix those first, and only then ask what is genuinely missing. He has done the deletion side of this — the ~180 monitors he shipped at Toyota replaced email triage rather than being added on top of it.",
+    a: "When nobody acts on what is already there. More dashboards on top of alerts nobody reads makes the noise problem worse, not better. His order of operations is: find the alerts that fire and get ignored, delete or fix those first, and only then ask what is genuinely missing. He has done the deletion side of this — the ~180 monitors he shipped for the automotive client replaced email triage rather than being added on top of it.",
     tags: ["monitoring", "alert fatigue", "opinion", "signal", "noise"],
   },
   {
@@ -287,7 +287,7 @@ const seeds: { q: string; a: string; tags?: string[] }[] = [
   },
   {
     q: "How does he reduce toil?",
-    a: "He looks for the thing somebody does every morning. At Toyota that was 5–6 hours a day of manual health checks, replaced with Python and Bash. At TransUnion it was manual configuration work, cut 75% with Ansible playbooks. At Toyota again, it was reading incident email by hand. None of it is clever engineering — it is noticing that a human is being used as a cron job and fixing that.",
+    a: "He looks for the thing somebody does every morning. For the automotive client that was 5–6 hours a day of manual health checks, replaced with Python and Bash. At TransUnion it was manual configuration work, cut 75% with Ansible playbooks. For the same automotive client, it was reading incident email by hand. None of it is clever engineering — it is noticing that a human is being used as a cron job and fixing that.",
     tags: ["toil", "automation", "python", "ansible", "sre"],
   },
   {
@@ -306,7 +306,7 @@ const seeds: { q: string; a: string; tags?: string[] }[] = [
   },
   {
     q: "Has he worked with observability at scale?",
-    a: "Yes, on several different axes. 100+ applications and 50+ microservices monitored at TransUnion, 200+ repositories instrumented at Toyota, an enterprise-wide ELK estate at Royal Mail, and 18 services plus around 8 agents on OAA. Different kinds of scale — breadth of repositories, depth of a single platform, and size of an estate — and he has done all three.",
+    a: "Yes, on several different axes. 100+ applications and 50+ microservices monitored at TransUnion, 200+ repositories instrumented for an automotive client, an enterprise-wide ELK estate for a postal client, and 18 services plus around 8 agents on OAA. Different kinds of scale — breadth of repositories, depth of a single platform, and size of an estate — and he has done all three.",
     tags: ["scale", "observability", "experience", "breadth"],
   },
   {
@@ -326,7 +326,7 @@ const seeds: { q: string; a: string; tags?: string[] }[] = [
   },
   {
     q: "What size of team has he worked in?",
-    a: "Everything from a 3-person cost-optimisation team at Signeasy to a 10-member support team he led at Capgemini and 15 engineers he mentored at TCS. He works across teams more than inside one — instrumenting 200+ repositories at Toyota meant working with whoever owned each of them.",
+    a: "Everything from a 3-person cost-optimisation team at Signeasy to a 10-member support team he led at Capgemini and 15 engineers he mentored at TCS. He works across teams more than inside one — instrumenting 200+ repositories for one client meant working with whoever owned each of them.",
     tags: ["team", "size", "collaboration", "leadership"],
   },
   {

@@ -29,7 +29,7 @@ export const profile = {
   years: yearsOfExperience(),
   tagline: "Reliability for systems that think",
   intro:
-    "I build the observability and reliability layer underneath large systems — most recently the telemetry platform for an agentic AI product, and before that full-stack APM instrumentation across Toyota North America.",
+    "I build the observability and reliability layer underneath large systems — most recently the telemetry platform for an agentic AI product, and before that full-stack APM instrumentation for a large North American automotive client.",
   /** The same person, said twice: once for anyone, once for engineers. */
   summary: {
     simple:
@@ -60,12 +60,12 @@ export const roles: Role[] = [
     period: "Dec 2025 – Present",
     location: "Bengaluru, India",
     blurb:
-      "Full-stack observability for Toyota Motor North America, then the backend-agnostic telemetry platform for Hitachi's Operational Agentic AI product, which is now onboarded by 5 clients and going multi-cloud across Azure, AWS and GCP.",
+      "Full-stack observability for a large North American automotive client, then the backend-agnostic telemetry platform for Hitachi's Operational Agentic AI product, which is now onboarded by 5 clients and going multi-cloud across Azure, AWS and GCP.",
     plain:
       "I build the monitoring layer for an AI product that helps IT teams find and fix problems, and I am setting the same product up on Google Cloud.",
     points: [
       "Delivered a backend-agnostic observability platform for the OAA agentic AI platform — 18 managed microservices and around 8 operational agents, alongside Confluent Kafka, PostgreSQL, Redis and App Gateway",
-      "Led DataDog APM and RUM instrumentation across 9 Toyota applications spanning 200+ repositories on Lambda, ECS Fargate and EKS Fargate — Java backends and Angular frontends",
+      "Led DataDog APM and RUM instrumentation across 9 client applications spanning 200+ repositories on Lambda, ECS Fargate and EKS Fargate — Java backends and Angular frontends",
       "Onboarded 5 clients onto the OAA platform and drive continuous delivery, security and SRE practices across their environments",
       "Leading the GCP build of the platform from scratch as OAA becomes cloud-agnostic across Azure, AWS and GCP — a private GKE cluster on a shared VPC, OpenTofu modules and an approval-gated pipeline mirroring the Azure baseline",
       "Run platform engineering and DevOps on private AKS: Gitflow releases (develop, release branches, GA tags), Helm charts with CalVer versions, and GitOps delivery through Argo CD",
@@ -108,7 +108,7 @@ export const roles: Role[] = [
     period: "Dec 2022 – Jan 2025",
     location: "Bengaluru, India",
     blurb:
-      "Order Management System infrastructure for $1B+ revenue telecom clients including Charter Communications, Comcast and Oracle.",
+      "Order Management System infrastructure for $1B+ revenue telecom clients in the US.",
     plain:
       "I moved a telecom ordering system from old servers to Kubernetes without stopping it.",
     points: [
@@ -141,11 +141,11 @@ export const roles: Role[] = [
     title: "Associate Consultant, Infrastructure & Observability",
     period: "Aug 2018 – Nov 2021",
     location: "Mumbai, Bangalore, Chennai",
-    blurb: "Enterprise observability for Royal Mail, plus a Kafka-based big data platform.",
+    blurb: "Enterprise observability for a national postal client, plus a Kafka-based big data platform.",
     plain:
-      "I replaced an old monitoring system for Royal Mail with a modern one.",
+      "I replaced an old monitoring system for a national postal client with a modern one.",
     points: [
-      "Architected the enterprise-wide ELK migration off legacy Nagios for Royal Mail — 40% lower operational cost, 60% faster incident resolution",
+      "Architected the enterprise-wide ELK migration off legacy Nagios for a national postal client — 40% lower operational cost, 60% faster incident resolution",
       "Led a 10-member support team at 99.5% SLA compliance",
       "Designed a Kafka-based big data cluster for US mail processing, onboarding 8 enterprise clients in 6 months",
       "Established ITIL incident, change and problem management via ServiceNow; introduced SonarQube and Nexus",
@@ -242,11 +242,11 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    title: "Toyota TMNA, full-stack APM & RUM instrumentation",
+    title: "Automotive client, full-stack APM & RUM instrumentation",
     org: "Hitachi Digital Services",
     period: "2025 — 2026",
     summary:
-      "DataDog APM and RUM across 9 Toyota applications and 200+ repositories on Lambda, ECS Fargate and EKS Fargate, with ~180 monitors wired into ServiceNow and PagerDuty.",
+      "DataDog APM and RUM across 9 client applications and 200+ repositories on Lambda, ECS Fargate and EKS Fargate, with ~180 monitors wired into ServiceNow and PagerDuty.",
     metrics: [
       { value: "200+", label: "repositories" },
       { value: "~180", label: "monitors shipped" },
@@ -255,7 +255,7 @@ export const projects: Project[] = [
   },
   {
     title: "Incident email ingestion pipeline",
-    org: "Toyota TMNA",
+    org: "Automotive client, North America",
     period: "2025 — 2026",
     summary:
       "Cron-driven ingestion of 15,000–18,000 daily incident emails into DataDog at 1,000 per 8-minute cycle, with Grok parsing and reference-table enrichment to kill false positives and duplicates.",
@@ -291,10 +291,10 @@ export const projects: Project[] = [
   },
   {
     title: "ELK enterprise migration",
-    org: "Capgemini / Royal Mail",
+    org: "Capgemini / postal client",
     period: "2020 — 2021",
     summary:
-      "Replaced legacy Nagios with an ELK stack across Royal Mail infrastructure, and onboarded 8 enterprise clients onto a Kafka-based big data cluster within six months.",
+      "Replaced legacy Nagios with an ELK stack across a national postal client's infrastructure, and onboarded 8 enterprise clients onto a Kafka-based big data cluster within six months.",
     metrics: [
       { value: "40%", label: "cost reduction" },
       { value: "60%", label: "faster resolution" },
@@ -355,7 +355,7 @@ export const lab: LabProject[] = [
 export const education = {
   degree: "B.Tech, Electrical and Electronics Engineering",
   school: "Vellore Institute of Technology (VIT), Vellore",
-  period: "2014 — 2018",
+  period: "2014 to 2018",
   detail: "CGPA 8.48/10, First Class with Distinction",
   extra:
     "Published a research paper on emotion recognition using machine learning and neuroscience. Internships at Schneider Electric, TE Connectivity and BEML.",
