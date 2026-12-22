@@ -198,7 +198,7 @@ function Numbers() {
     { label: ["Services on the agentic AI platform", "Managed microservices"], value: "18", note: 1 },
     { label: ["AI agents, every run traceable", "Operational agents traced end to end"], value: "about 8", note: 1 },
     { label: ["Client companies onboarded", "Clients onboarded"], value: "5", note: 1 },
-    { label: ["Toyota applications monitored", "Applications with APM and RUM"], value: "9", note: 2 },
+    { label: ["Client applications monitored", "Applications with APM and RUM"], value: "9", note: 2 },
     { label: ["Code repositories covered", "Repositories instrumented"], value: "200+", note: 2 },
     { label: ["Alarms wired to the on-call tools", "Monitors into ServiceNow and PagerDuty"], value: "about 180", note: 2 },
   ]
@@ -220,7 +220,7 @@ function Numbers() {
       </table>
       <ol className="footnotes">
         <li>The OAA agentic AI platform, Hitachi Digital Services. Used by client teams, so it is private and there is no public link.</li>
-        <li>Toyota Motor North America, Datadog APM and RUM, Hitachi Digital Services. Also private.</li>
+        <li>A large North American automotive client, Datadog APM and RUM, Hitachi Digital Services. Also private.</li>
       </ol>
     </div>
   )
